@@ -79,3 +79,4 @@ Open `http://YOUR-EC2-PUBLIC-IP/`. Health check URL: `/api/health` (returns `{"s
 
 Test push for Jenkins
 Test push for Jenkins
+Trigger Selenium pipeline
