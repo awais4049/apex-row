@@ -47,7 +47,7 @@ pipeline {
     stage('Selenium Tests') {
       steps {
         script {
-          docker.image('markhobson/maven-chrome:jdk-17').inside('--network host') {
+          docker.image('markhobson/maven-chrome:jdk-17').inside('--network host -e HOME=/tmp --shm-size=256m') {
             dir('tests-repo') {
               sh 'mvn -B -Dmaven.repo.local=$WORKSPACE/.m2 test -Dbase.url=http://localhost:8100'
             }
